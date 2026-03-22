@@ -4,11 +4,11 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Hi%2C%20I'm%20Madhumitha%20👋&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20Engineer%20%7C%20LLM%20Systems%20%7C%20Multi-Agent%20Architectures&descAlignY=58&descColor=d0d0ff&descSize=18" width="100%"/>
 
 <!-- TYPING ANIMATION -->
-<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=700&size=22&pause=1000&color=a78bfa&center=true&vCenter=true&width=700&lines=I+build+AI+systems+that+actually+work+🚀;LLMs+%7C+RAG+%7C+Multi-Agent+Pipelines+🤖;Fine-Tuning+%7C+MLOps+%7C+Cloud+Deployments+☁️;Open+to+Full-Time+Roles+%7C+Open+to+Relocate+📍" alt="Typing SVG"/>
+<img src="https://readme-typing-svg.demolab.com?font=Nunito&weight=700&size=22&pause=1000&color=a78bfa&center=true&vCenter=true&width=700&lines=I+build+AI+systems+that+actually+work+%F0%9F%9A%80;LLMs+%7C+RAG+%7C+Multi-Agent+Pipelines+%F0%9F%A4%96;Fine-Tuning+%7C+MLOps+%7C+Cloud+Deployments+%E2%98%81%EF%B8%8F;Open+to+Full-Time+Roles+%7C+Open+to+Relocate+%F0%9F%93%8D" alt="Typing SVG" width="700"/>
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pamala)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/madhumitha-pamala-62b17020b)
 [![GitHub](https://img.shields.io/badge/GitHub-4c1d95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PamalaMadhumithaYadav)
 [![Email](https://img.shields.io/badge/Email%20Me-6d28d9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pamalamadhumithayadav@gmail.com)
 [![Open to Work](https://img.shields.io/badge/✅%20Open%20to%20Work-5b21b6?style=for-the-badge)](mailto:pamalamadhumithayadav@gmail.com)
@@ -133,7 +133,7 @@ I'm an **AI/ML Engineer** who loves building intelligent systems that go beyond 
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/pamala)
+[![LinkedIn](https://img.shields.io/badge/Connect_on_LinkedIn-7c3aed?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/madhumitha-pamala-62b17020b)
 [![GitHub](https://img.shields.io/badge/Follow_on_GitHub-6d28d9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/PamalaMadhumithaYadav)
 [![Email](https://img.shields.io/badge/Send_an_Email-5b21b6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:pamalamadhumithayadav@gmail.com)
 
