@@ -24,7 +24,7 @@
 I'm an **AI/ML Engineer** who loves building intelligent systems that go beyond prototypes and actually work in production.
 
 🎓 **MS in Computer Science** — University at Buffalo *(GPA: 3.7 / 4.0)*
-🎓 **B.Tech in Computer Science** — Sri Venkateswara College *(GPA: 9.5 / 10.0)*
+
 
 💡 I specialize in:
 - Designing **Multi-Agent AI systems** using LangChain & LangGraph
